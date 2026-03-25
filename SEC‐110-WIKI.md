@@ -48,3 +48,25 @@ Two keys - Using a public and a private key to encode and decode the cipher. (Sl
 #Common applications
 Data at rest - being stored in a set location
 In Transit - Data being sent over the internet
+
+##Week 8 No class due to spring break!
+
+##Week 9
+We went over ciphers and hashing again, and briefly covered how encryption needs another level of security because they can be easily reversed.
+
+#Week 10
+Network Topology - Describes how devices in a network are arranged. Common network topologies include:
+Bus - Devices connected by a single line.
+Ring - Devices are connected in a loop.
+Star - Devices are connected to a central hub.
+Mesh - Devices are connected in a web.
+
+A network is made up of different connected devices (can include Servers, Hubs, Switches, Routers, Bridges, Access Points)
+
+Types of networks:
+LAN - local area network (like a home network)
+WLAN - This is a LAN that uses wifi instead of cables (wireless)
+WAN - Wide Area Network covers a large geographical area 
+PAN - Personal area network connects devices through Bluetooth, like headphones and peripherals.
+MAN - Metropolitan area network is a WAN that is a government-like building (hospital, school, etc.)
+
