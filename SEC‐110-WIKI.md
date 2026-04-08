@@ -70,3 +70,24 @@ WAN - Wide Area Network covers a large geographical area
 PAN - Personal area network connects devices through Bluetooth, like headphones and peripherals.
 MAN - Metropolitan area network is a WAN that is a government-like building (hospital, school, etc.)
 
+##Week 11 
+
+Difference between the internet and the web
+
+Internet - global connectivity of networks and computers 
+
+Web - uses the internet to access databases and servers
+
+Static web page - is a text file containing HTML with fixed content
+
+Dynamic Web pages - Websites are interactive and can change based on user input or real-time data
+
+Markup tags provide information about the page.
+
+HTML is HyperText Markup Language - a standard markup language used to structure and style websites.
+
+CSS is Cascading Style Sheets
+
+JavaScript is a client-side scripting language
+
+
